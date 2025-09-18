@@ -1,0 +1,26 @@
+@startuml ActivityDiagram_PexingBar_Simple
+!theme vibrant
+title Diagramme d'Activite - PEXING BAR (Processus de Reservation)
+
+start
+
+:Client selectionne activite;
+:Client choisit date et heure;
+
+if (Creneau disponible ?) then (oui)
+  :Client renseigne informations;
+  :Client confirme reservation;
+  :Systeme enregistre reservation;
+  :Systeme envoie confirmation;
+else (non)
+  :Systeme propose alternatives;
+endif
+
+stop
+
+note bottom
+Le Diagramme d'Activite montre l'ENCHAINEMENT des actions
+pour accomplir un processus metier du debut a la fin
+end note
+
+@enduml

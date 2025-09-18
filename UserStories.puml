@@ -1,0 +1,96 @@
+@startuml UserStories_PexingBar
+!theme vibrant
+title User Stories - PEXING BAR
+
+left to right direction
+
+actor "Client" as client #lightblue
+actor "Administrateur" as admin #lightcoral
+
+rectangle "EPIC : Gestion des Réservations" #lightgreen {
+  
+  rectangle "US001 - Réserver Jeux de Société" as US001 {
+    note bottom : **En tant que** client\n**Je veux** pouvoir réserver une table\npour jouer aux jeux de société\n**Afin de** m'assurer d'avoir une place disponible\n\n**Critères d'acceptation :**\n• Sélection date/heure\n• Choix du nombre de joueurs (2-8)\n• Sélection jeux préférés (optionnel)\n• Confirmation par email\n• Possibilité d'ajouter commentaires\n\n**Priorité :** HAUTE\n**Points :** 8
+  }
+  
+  rectangle "US002 - Réserver Jeux Vidéo" as US002 {
+    note bottom : **En tant que** client\n**Je veux** pouvoir réserver des consoles\nde jeux vidéo\n**Afin de** jouer entre amis sur nos jeux préférés\n\n**Critères d'acceptation :**\n• Choix de la console (PS5, Xbox, Switch)\n• Durée de session (1h-4h)\n• Sélection des jeux disponibles\n• Paiement en ligne possible\n• Confirmation immédiate\n\n**Priorité :** HAUTE\n**Points :** 8
+  }
+  
+  rectangle "US003 - Réserver Session VR" as US003 {
+    note bottom : **En tant que** client\n**Je veux** pouvoir réserver une session VR\n**Afin de** découvrir les jeux en réalité virtuelle\n\n**Critères d'acceptation :**\n• Sélection du jeu VR dans le catalogue\n• Créneaux de 30min, 1h, 2h\n• Briefing sécurité automatiquement planifié\n• Limite d'âge respectée\n• Équipement vérifié avant réservation\n\n**Priorité :** MOYENNE\n**Points :** 13
+  }
+  
+  rectangle "US004 - Modifier/Annuler Réservation" as US004 {
+    note bottom : **En tant que** client\n**Je veux** pouvoir modifier ou annuler\nmes réservations\n**Afin de** m'adapter aux imprévus\n\n**Critères d'acceptation :**\n• Modification jusqu'à 2h avant\n• Annulation jusqu'à 4h avant\n• Remboursement selon conditions\n• Notification automatique au bar\n• Nouvel email de confirmation\n\n**Priorité :** MOYENNE\n**Points :** 5
+  }
+}
+
+rectangle "EPIC : Gestion des Événements" #lightyellow {
+  
+  rectangle "US005 - S'inscrire Événements" as US005 {
+    note bottom : **En tant que** client\n**Je veux** pouvoir m'inscrire aux événements\n**Afin de** participer aux tournois et soirées\n\n**Critères d'acceptation :**\n• Liste des événements à venir\n• Détails (règlement, prix, récompenses)\n• Inscription avec limite de participants\n• Paiement en ligne si payant\n• Notifications de rappel\n\n**Priorité :** MOYENNE\n**Points :** 8
+  }
+  
+  rectangle "US006 - Consulter Événements" as US006 {
+    note bottom : **En tant que** client\n**Je veux** consulter le programme des événements\n**Afin de** planifier ma participation\n\n**Critères d'acceptation :**\n• Calendrier des événements\n• Filtrage par type/date\n• Description complète\n• Nombre de places restantes\n• Historique des événements passés\n\n**Priorité :** BASSE\n**Points :** 3
+  }
+}
+
+rectangle "EPIC : Services et Communication" #lightcyan {
+  
+  rectangle "US007 - Commander Restauration" as US007 {
+    note bottom : **En tant que** client\n**Je veux** pouvoir consulter le menu et commander\n**Afin de** manger/boire pendant ma session\n\n**Critères d'acceptation :**\n• Menu interactif avec photos\n• Commande depuis ma table\n• Prix et allergènes indiqués\n• Livraison à la table\n• Paiement intégré ou séparé\n\n**Priorité :** MOYENNE\n**Points :** 13
+  }
+  
+  rectangle "US008 - Recevoir Notifications" as US008 {
+    note bottom : **En tant que** client\n**Je veux** recevoir des confirmations et rappels\n**Afin de** ne pas oublier mes réservations\n\n**Critères d'acceptation :**\n• Email de confirmation immédiate\n• SMS de rappel 24h avant\n• Notification en cas de modification\n• Possibilité de se désabonner\n• Format responsive mobile\n\n**Priorité :** HAUTE\n**Points :** 5
+  }
+}
+
+rectangle "EPIC : Administration" #mistyrose {
+  
+  rectangle "US009 - Gérer Planning" as US009 {
+    note bottom : **En tant qu'** administrateur\n**Je veux** gérer les créneaux disponibles\n**Afin d'** optimiser l'occupation du bar\n\n**Critères d'acceptation :**\n• Vue calendrier complète\n• Modification des horaires d'ouverture\n• Gestion des fermetures exceptionnelles\n• Réservation de créneaux pour maintenance\n• Export planning PDF\n\n**Priorité :** HAUTE\n**Points :** 13
+  }
+  
+  rectangle "US010 - Suivre Réservations" as US010 {
+    note bottom : **En tant qu'** administrateur\n**Je veux** suivre les réservations en temps réel\n**Afin d'** organiser efficacement l'espace\n\n**Critères d'acceptation :**\n• Dashboard temps réel\n• Statuts des tables (libre/occupé/réservé)\n• Historique des réservations\n• Statistiques d'occupation\n• Alertes pour conflits\n\n**Priorité :** HAUTE\n**Points :** 21
+  }
+  
+  rectangle "US011 - Créer Événements" as US011 {
+    note bottom : **En tant qu'** administrateur\n**Je veux** créer et gérer les événements\n**Afin d'** animer le bar et fidéliser la clientèle\n\n**Critères d'acceptation :**\n• Création d'événements récurrents\n• Gestion des inscriptions et listes d'attente\n• Communication automatique aux participants\n• Suivi de la rentabilité\n• Gestion des récompenses/prix\n\n**Priorité :** MOYENNE\n**Points :** 13
+  }
+  
+  rectangle "US012 - Gérer Équipements" as US012 {
+    note bottom : **En tant qu'** administrateur\n**Je veux** gérer l'état des équipements\n**Afin de** maintenir la qualité du service\n\n**Critères d'acceptation :**\n• Inventaire complet des équipements\n• Planification de la maintenance\n• Statuts (disponible/maintenance/HS)\n• Historique des pannes\n• Alertes préventives\n\n**Priorité :** MOYENNE\n**Points :** 8
+  }
+}
+
+' Relations visuelles
+client --> US001
+client --> US002
+client --> US003
+client --> US004
+client --> US005
+client --> US006
+client --> US007
+client --> US008
+
+admin --> US009
+admin --> US010
+admin --> US011
+admin --> US012
+
+note bottom of US001 : 🎯 **SPRINT 1**
+note bottom of US002 : 🎯 **SPRINT 1**
+note bottom of US008 : 🎯 **SPRINT 1**
+
+note bottom of US003 : 🚀 **SPRINT 2**
+note bottom of US005 : 🚀 **SPRINT 2**
+note bottom of US009 : 🚀 **SPRINT 2**
+
+note bottom of US007 : ⭐ **SPRINT 3**
+note bottom of US010 : ⭐ **SPRINT 3**
+
+@enduml
